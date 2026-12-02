@@ -1,15 +1,15 @@
 import type { ComponentType, SVGProps } from "react";
 
-import { React } from "components/icons/react";
 import { TypeScript } from "components/icons/typescript";
 import { JavaScript } from "components/icons/javascript";
+import { Python } from "components/icons/python";
+import { SQL } from "components/icons/sql";
+import { React } from "components/icons/react";
 import { Nextjs } from "components/icons/next";
 import { TanStack } from "components/icons/tanstack";
-import { Vite } from "components/icons/vite";
+import { TailwindCSS } from "components/icons/tailwindcss";
 import { HTML5 } from "components/icons/html";
 import { CSS } from "components/icons/css";
-import { TailwindCSS } from "components/icons/tailwindcss";
-import { Python } from "components/icons/python";
 import { Django } from "components/icons/django";
 import { Nodejs } from "components/icons/node";
 import { Expressjs } from "components/icons/express";
@@ -20,9 +20,9 @@ import { TestingLibrary } from "components/icons/testing-library";
 import { Vitest } from "components/icons/vitest";
 import { Pytest } from "components/icons/pytest";
 import { Git } from "components/icons/git";
-import { GitHub } from "components/icons/github";
 import { Docker } from "components/icons/docker";
-import { VisualStudioCode } from "components/icons/vscode";
+import { Vite } from "components/icons/vite";
+import { GitHub } from "components/icons/github";
 import { Figma } from "components/icons/figma";
 import { Postman } from "components/icons/postman";
 import { Codex } from "components/icons/codex";
@@ -40,33 +40,36 @@ type Skill = {
 
 const skills: Skill[] = [
   {
+    title: "Languages",
+    technologies: [
+      { label: "TypeScript", icon: TypeScript },
+      { label: "JavaScript", icon: JavaScript },
+      { label: "Python", icon: Python },
+      { label: "SQL", icon: SQL },
+    ],
+  },
+  {
     title: "Frontend",
     technologies: [
       { label: "React", icon: React },
-      { label: "TypeScript", icon: TypeScript },
-      { label: "JavaScript", icon: JavaScript },
       { label: "Next.js", icon: Nextjs },
       { label: "TanStack Query", icon: TanStack },
-      { label: "Vite", icon: Vite },
+      { label: "Tailwind CSS", icon: TailwindCSS },
       { label: "HTML", icon: HTML5 },
       { label: "CSS", icon: CSS },
-      { label: "Tailwind CSS", icon: TailwindCSS },
     ],
   },
   {
     title: "Backend",
     technologies: [
-      { label: "Python", icon: Python },
       { label: "Django", icon: Django },
       { label: "Node.js", icon: Nodejs },
       { label: "Express.js", icon: Expressjs },
       { label: "Hono", icon: Hono },
+      { label: "PostgreSQL", icon: PostgreSQL },
     ],
   },
-  {
-    title: "Databases",
-    technologies: [{ label: "PostgreSQL", icon: PostgreSQL }],
-  },
+
   {
     title: "Testing",
     technologies: [
@@ -80,9 +83,9 @@ const skills: Skill[] = [
     title: "Tools",
     technologies: [
       { label: "Git", icon: Git },
-      { label: "GitHub", icon: GitHub },
       { label: "Docker", icon: Docker },
-      { label: "VS Code", icon: VisualStudioCode },
+      { label: "Vite", icon: Vite },
+      { label: "GitHub Actions", icon: GitHub },
       { label: "Figma", icon: Figma },
       { label: "Postman", icon: Postman },
       { label: "Codex", icon: Codex },

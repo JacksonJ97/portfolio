@@ -5,8 +5,8 @@ export default function Work() {
 
       <div className="grid gap-2 xs:grid-cols-2 xs:items-center xs:gap-x-4 xs:gap-y-1">
         <div className="flex flex-col gap-1 xs:contents">
-          <h3 className="font-medium">PheedLoop</h3>
-          <p className="text-sm text-(--text-muted-color)">Full Stack Software Engineer</p>
+          <h3 className="font-medium">Full Stack Software Engineer</h3>
+          <p className="text-sm text-(--text-muted-color)">PheedLoop</p>
         </div>
 
         <div className="flex flex-col gap-1 xs:contents">
