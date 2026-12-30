@@ -2,8 +2,8 @@ import resume from "assets/resume.pdf";
 import { LinkButton } from "components/link-button";
 import { Mail } from "components/icons/mail";
 import { GitHub } from "components/icons/github";
-import { Download } from "components/icons/download";
-import { Linkedin } from "components/icons/linkedin";
+import { Document } from "components/icons/document";
+import { LinkedIn } from "components/icons/linkedin";
 
 export default function About() {
   return (
@@ -35,7 +35,7 @@ export default function About() {
           Email
         </LinkButton>
         <LinkButton href={resume}>
-          <Download className="size-4" aria-hidden="true" />
+          <Document className="size-4" aria-hidden="true" />
           Resume
         </LinkButton>
         <LinkButton href="https://github.com/JacksonJ97">
@@ -43,7 +43,7 @@ export default function About() {
           GitHub
         </LinkButton>
         <LinkButton href="https://www.linkedin.com/in/jacksonjude/">
-          <Linkedin className="size-4" aria-hidden="true" />
+          <LinkedIn className="size-4" aria-hidden="true" />
           LinkedIn
         </LinkButton>
       </div>
